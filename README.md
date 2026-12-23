@@ -14,6 +14,8 @@ On December 23, 2026, the OpenAI dashboard declined new skills-only submissions 
 
 [Optional remote impact preview](mcp/README.md) · The stable download above stays offline.
 
+[Deployment setup](DEPLOY.md) · [Automated checks](https://github.com/eunsang1cho/narrative-engine-plugin/actions/workflows/impact.yml)
+
 ## Start in conversation
 
 Use a host that supports Agent Plugins and skill execution. Once installed, ask in plain language.
