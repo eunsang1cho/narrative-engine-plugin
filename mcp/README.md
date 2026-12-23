@@ -1,6 +1,6 @@
 # Remote impact preview · 0.2.0
 
-The [hosted preview](https://narrative-engine-plugin.vercel.app) accepts MCP requests at `/mcp`. Watch the [recorded response replay](https://narrative-engine-plugin.vercel.app/walkthrough.mp4) using synthetic graphs. The stable ZIP remains offline. Directory approval is pending. [Data handling](PRIVACY.md) · [Usage terms](TERMS.md)
+The [hosted preview](https://narrative-engine-plugin.vercel.app) accepts MCP requests at `/mcp`. Watch the [recorded response replay](https://narrative-engine-plugin.vercel.app/walkthrough.mp4) using synthetic graphs. The stable ZIP remains offline. The [0.2.0 candidate](../dist/narrative-engine-0.2.0.zip) is available for testing. Directory approval is unconfirmed. [Data handling](PRIVACY.md) · [Usage terms](TERMS.md)
 
 ## Try locally
 
