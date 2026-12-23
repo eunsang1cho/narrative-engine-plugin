@@ -1,0 +1,86 @@
+name: Narrative impact
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'mcp/**'
+      - 'skills/narrative-engine/scripts/**'
+      - '.github/workflows/impact.yml'
+  pull_request:
+    paths:
+      - 'mcp/**'
+      - 'skills/narrative-engine/scripts/**'
+      - '.github/workflows/impact.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: node mcp/smoke.mjs
+      - run: python -m pip install "mcp==1.29.0"
+      - run: python -B mcp/check.py
+
+  deploy:
+    needs: verify
+    if: >-
+      github.repository == 'eunsang1cho/narrative-engine-plugin' &&
+      github.event_name != 'pull_request' && github.ref == 'refs/heads/main' &&
+      vars.WORKERS_FREE_CONFIRMED == 'true'
+    concurrency:
+      group: impact-production
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Prepare pinned Wrangler
+        run: npm install --prefix "$RUNNER_TEMP/cli" --no-fund --no-audit wrangler@4.177.0
+      - name: Check deployment target
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SUBDOMAIN: ${{ vars.WORKERS_SUBDOMAIN }}
+        run: |
+          [[ "$SUBDOMAIN" =~ ^[a-z0-9-]+$ ]]
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
+      - name: Publish Worker
+        working-directory: mcp
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          test -n "$CLOUDFLARE_ACCOUNT_ID" && test -n "$CLOUDFLARE_API_TOKEN" || exit 1
+          "$RUNNER_TEMP/cli/node_modules/.bin/wrangler" deploy --keep-vars
+      - name: Verify live service with synthetic data
+        env:
+          SUBDOMAIN: ${{ vars.WORKERS_SUBDOMAIN }}
+        run: |
+          url="https://narrative-engine-impact.$SUBDOMAIN.workers.dev/mcp"
+          for wait in 2 5 10 20; do
+            sleep "$wait"
+            if node mcp/smoke.mjs "$url"; then
+              echo "Verified $url" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+          done
+          exit 1
