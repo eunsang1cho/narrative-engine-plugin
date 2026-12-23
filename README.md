@@ -12,6 +12,8 @@ I’m sharing this skill for free. I don’t make money from it. If this idea an
 
 On December 23, 2026, the OpenAI dashboard declined new skills-only submissions before review. This version is distributed through GitHub. For hosts that accept plugin ZIPs, use the download above. For hosts that accept skill folders, extract the ZIP and select `skills/narrative-engine`.
 
+[Optional remote impact preview](mcp/README.md) · The stable download above stays offline.
+
 ## Start in conversation
 
 Use a host that supports Agent Plugins and skill execution. Once installed, ask in plain language.
