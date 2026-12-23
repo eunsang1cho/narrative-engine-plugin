@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "narrative-engine",
-  "version": "0.1.0",
-  "description": "Plan fiction from a premise or import a manuscript. Review how a proposed change affects characters, knowledge and later scenes. Keep versioned project files and preview edits before approval. Works in English and Korean. Verified file operations require Python 3 and Node.js 24 in the host environment. Inferred links may be incomplete.",
+  "version": "0.1.1",
+  "description": "Plan fiction from a premise or import a manuscript. Review how a proposed change affects characters, knowledge and later scenes. Keep versioned project files and preview edits before approval. Works in English and Korean. Verified file operations require Python 3 and Node.js 24 in the host environment. Inferred links may be incomplete.\n\nSource and guides on GitHub — https://github.com/eunsang1cho/narrative-engine-plugin",
   "author": {
     "name": "eunsang1cho",
     "url": "https://github.com/eunsang1cho"
@@ -20,7 +20,7 @@
       "interface": {
         "displayName": "Narrative Engine",
         "shortDescription": "Trace changes in fiction",
-        "longDescription": "Plan fiction from a premise or import a manuscript. Review how a proposed change affects characters, knowledge and later scenes. Keep versioned project files and preview edits before approval. Works in English and Korean. Verified file operations require Python 3 and Node.js 24 in the host environment. Inferred links may be incomplete.",
+        "longDescription": "Plan fiction from a premise or import a manuscript. Review how a proposed change affects characters, knowledge and later scenes. Keep versioned project files and preview edits before approval. Works in English and Korean. Verified file operations require Python 3 and Node.js 24 in the host environment. Inferred links may be incomplete.\n\nSource and guides on GitHub — https://github.com/eunsang1cho/narrative-engine-plugin",
         "developerName": "eunsang1cho",
         "category": "Productivity",
         "capabilities": [
