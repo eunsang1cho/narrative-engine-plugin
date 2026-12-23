@@ -1,0 +1,12 @@
+{
+  "ko": {
+    "scope": "검토 장면 {scenes} · 예상 Effort {score}/100. 등록된 관계 기준이며 아직 적용하지 않았어요.",
+    "unknown": "등록된 근거가 없어 영향 범위를 확정할 수 없어요. 관련 설정과 참조를 먼저 확인해야 해요.",
+    "review": "수정 전후를 확인해 주세요. 이 변경을 적용할까요?"
+  },
+  "en": {
+    "scope": "Review scenes {scenes}. Estimated Effort {score}/100 from indexed references. No edits applied.",
+    "unknown": "No indexed evidence. Check the referenced object before estimating impact.",
+    "review": "Please review the proposed changes. Apply this version?"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "short-fiction",
+  "total": [
+    9500,
+    10500
+  ],
+  "scenes": [
+    [
+      1700,
+      2000,
+      "Establish a goal and its immediate cost."
+    ],
+    [
+      1800,
+      2100,
+      "Make a testable choice."
+    ],
+    [
+      1900,
+      2200,
+      "Reveal an obstacle that changes the plan."
+    ],
+    [
+      1900,
+      2200,
+      "Choose a response and pay a cost."
+    ],
+    [
+      1700,
+      2000,
+      "Resolve the conflict and revisit the opening."
+    ]
+  ],
+  "requirements": {
+    "R01": "Match the requested language and point of view.",
+    "R02": "Track what each character knows and what they want.",
+    "R03": "Give each scene a distinct choice or discovery.",
+    "R04": "Preserve the author’s constraints and identify unresolved conflicts."
+  },
+  "audit": {
+    "A01": "Repeated explanations, dialogue and success patterns",
+    "A02": "Distinct scene goals, obstacles, discoveries and choices",
+    "A03": "Distinct voices, agency, judgments and POV",
+    "A04": "Causal links, controls and evidence for significant claims",
+    "A05": "Consistency of setting, dates and available technology",
+    "A06": "Memory, knowledge boundaries and abilities",
+    "A07": "Setup and payoff across the first and last scenes",
+    "A08": "Measured scene and manuscript lengths",
+    "A09": "Exposition interrupting action"
+  }
+}

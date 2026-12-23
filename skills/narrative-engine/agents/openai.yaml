@@ -1,0 +1,14 @@
+interface:
+  display_name: Narrative Engine
+  short_description: Track versioned story JSON, evidence and approved edits
+  default_prompt: Use $narrative-engine to analyze this manuscript or outline my premise
+    and prepare Narrative Engine scene JSON.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

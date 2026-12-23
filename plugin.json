@@ -1,0 +1,44 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "narrative-engine",
+  "version": "0.1.0",
+  "description": "Plan fiction from a premise or import a manuscript. Review how a proposed change affects characters, knowledge and later scenes. Keep versioned project files and preview edits before approval. Works in English and Korean. Verified file operations require Python 3 and Node.js 24 in the host environment. Inferred links may be incomplete.",
+  "author": {
+    "name": "eunsang1cho",
+    "url": "https://github.com/eunsang1cho"
+  },
+  "homepage": "https://github.com/eunsang1cho/narrative-engine-plugin",
+  "repository": "https://github.com/eunsang1cho/narrative-engine-plugin",
+  "keywords": [
+    "fiction",
+    "writing",
+    "continuity",
+    "revision"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Narrative Engine",
+        "shortDescription": "Trace changes in fiction",
+        "longDescription": "Plan fiction from a premise or import a manuscript. Review how a proposed change affects characters, knowledge and later scenes. Keep versioned project files and preview edits before approval. Works in English and Korean. Verified file operations require Python 3 and Node.js 24 in the host environment. Inferred links may be incomplete.",
+        "developerName": "eunsang1cho",
+        "category": "Productivity",
+        "capabilities": [
+          "Plan fiction",
+          "Review story continuity",
+          "Compare revisions"
+        ],
+        "websiteURL": "https://github.com/eunsang1cho/narrative-engine-plugin",
+        "supportURL": "https://github.com/eunsang1cho/narrative-engine-plugin/issues",
+        "defaultPrompt": [
+          "Turn my premise into a story plan. Wait before drafting.",
+          "Which scenes would change if the letter arrived a day later?",
+          "Compare the last two revisions of my project."
+        ],
+        "brandColor": "#182443",
+        "composerIcon": "./skills/narrative-engine/assets/icon.svg",
+        "logo": "./skills/narrative-engine/assets/icon.svg"
+      }
+    }
+  }
+}
