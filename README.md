@@ -1,6 +1,6 @@
 # Narrative Engine
 
-**Free writing plugin · English and Korean · 0.1.1**
+**Free writing plugin · English and Korean · 0.1.2**
 
 If a letter arrives one day later, which scenes still make sense? Narrative Engine helps writers trace that question through a story, review a proposed edit and keep the earlier version.
 
@@ -56,4 +56,4 @@ The plugin has no publisher-operated server or built-in telemetry. Your host pro
 
 The plugin archive contains root plugin.json and the complete skills/ directory. The reading guides at the repository root are for visitors. To reproduce the upload layout from a checkout, run this command at the root.
 
-    git archive --format=zip --output=narrative-engine-0.1.1.zip HEAD plugin.json skills
+    git archive --format=zip --output=narrative-engine-0.1.2.zip HEAD plugin.json skills
