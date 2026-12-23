@@ -1,0 +1,7 @@
+{
+  "name": "narrative-engine-impact",
+  "private": true,
+  "type": "module",
+  "engines": {"node": "24.x"},
+  "scripts": {"test": "node mcp/vercel-check.mjs && node mcp/smoke.mjs"}
+}

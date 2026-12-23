@@ -1,4 +1,4 @@
-// Exercise the exact Worker module locally or a deployed workers.dev endpoint.
+// Exercise the exact Worker module locally or a supported HTTPS endpoint.
 import assert from "node:assert/strict";
 import worker from "./worker.mjs";
 
@@ -6,7 +6,7 @@ const endpoint = process.argv[2];
 if (endpoint) {
   const url = new URL(endpoint);
   assert.equal(url.protocol, "https:");
-  assert.match(url.hostname, /^narrative-engine-impact\.[a-z0-9-]+\.workers\.dev$/);
+  assert.match(url.hostname, /^(?:narrative-engine-impact\.[a-z0-9-]+\.workers\.dev|[a-z0-9-]+\.vercel\.app)$/);
   assert.equal(endpoint, url.origin + "/mcp");
 }
 async function rpc(method, params, id) {

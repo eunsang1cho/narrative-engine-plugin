@@ -72,7 +72,7 @@ async def check(url):
 
 
 if __name__=='__main__':
-    process=subprocess.Popen(['node',str(here/'local.mjs')],stdout=subprocess.PIPE,text=True)
+    process=subprocess.Popen(['node',str(here/'local.mjs'),*sys.argv[1:]],stdout=subprocess.PIPE,text=True)
     try:
         asyncio.run(check(process.stdout.readline().strip()))
     finally:

@@ -18,6 +18,10 @@ The key changes in scene 0. Scene 1 uses it to open the gate. Scene 2 requires a
 
 ## Hosting
 
+For Vercel Hobby, see the [deployment guide](../DEPLOY.md). Run npm test and python3 -B mcp/check.py --vercel to test the adapter locally.
+
+### Cloudflare alternative
+
 Use a new Worker on a confirmed Workers Free account. No other services or secrets are needed. Deploy worker.mjs as a module with observability and preview URLs disabled. For Wrangler, run wrangler deploy from this directory after confirming the target account and unused service name. Do not enable billing. The public tool can exhaust the free quota. Use local fallback when unavailable. Request limits are 32 KiB, 256 scenes, 1,024 distinct directed edges and 1,000,000 characters per scene.
 
 Use the assigned HTTPS origin and path /mcp. For domain verification, configure OPENAI_CHALLENGE with the public challenge value provided by the portal. Check the exact plain text at /.well-known/openai-apps-challenge. Remove the value when no longer needed. Test the live MCP connection with synthetic data before submission.

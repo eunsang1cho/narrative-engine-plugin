@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "node mcp/vercel-check.mjs && node mcp/smoke.mjs",
+  "outputDirectory": "public",
+  "rewrites": [
+    {"source":"/mcp","destination":"/api/mcp"},
+    {"source":"/.well-known/openai-apps-challenge","destination":"/api/challenge"}
+  ]
+}
