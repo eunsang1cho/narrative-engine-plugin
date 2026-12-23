@@ -8,9 +8,13 @@ I’m sharing this skill for free. I don’t make money from it. If this idea an
 
 [한국어 안내](GUIDE.ko.txt) · [Skill instructions](skills/narrative-engine/SKILL.md) · [Plugin manifest](plugin.json)
 
+[Download the 0.1.2 plugin ZIP](https://github.com/eunsang1cho/narrative-engine-plugin/raw/main/dist/narrative-engine-0.1.2.zip) · [Source snapshot](https://github.com/eunsang1cho/narrative-engine-plugin/tree/0e5cc12f853d9baa0a4499e76308279029430ad6)
+
+On December 23, 2026, the OpenAI dashboard declined new skills-only submissions before review. This version is distributed through GitHub. For hosts that accept plugin ZIPs, use the download above. For hosts that accept skill folders, extract the ZIP and select `skills/narrative-engine`.
+
 ## Start in conversation
 
-Use a host that supports Agent Plugins and skill execution. This repository contains the release files. It does not imply approval or availability in a particular directory. Once installed, ask in plain language.
+Use a host that supports Agent Plugins and skill execution. Once installed, ask in plain language.
 
 | Your starting point | Try saying |
 |---|---|
