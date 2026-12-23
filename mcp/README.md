@@ -1,6 +1,6 @@
 # Remote impact preview · 0.2.0
 
-This is a source preview. The stable ZIP remains offline. No hosted endpoint or directory approval is implied. [Data handling](PRIVACY.md) · [Usage terms](TERMS.md)
+The [hosted preview](https://narrative-engine-plugin.vercel.app) accepts MCP requests at `/mcp`. Watch the [recorded response replay](https://narrative-engine-plugin.vercel.app/walkthrough.mp4) using synthetic graphs. The stable ZIP remains offline. Directory approval is pending. [Data handling](PRIVACY.md) · [Usage terms](TERMS.md)
 
 ## Try locally
 
